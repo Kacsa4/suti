@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Schoolbell', cursive; 
+}
+
+
+@font-face {
+    font-family: 'Schoolbell';
+    src: url('forras/Schoolbell-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+body {
+    background: url("background.png") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    min-width: 100vw;
+    padding: 64px 32px; 
+    display: grid;
+    place-items: center; 
+}
+
+
+main {
+    max-width: 90vw;
+    min-height: calc(100vh - 128px); 
+    width: 1200px; 
+    
+    background: #ffffff;
+    border-radius: 12px;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0 0 black;
+}
+
+
+section {
+    padding: 32px;
+    display: block; 
+}
+
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr 100px 100px; 
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+nav button:nth-child(1) {
+    grid-column: 2 / 3; 
+}
+nav button:nth-child(2) {
+    grid-column: 3 / 4; 
+}
+
+
+
+nav button {
+    color: #8d5b1a; 
+    background: #feda70; 
+    font-size: 20px;
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    border: 3px solid black; 
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 2px 2px 0 0 black; 
+    width: 100%;
+}
+
+
+.active-button {
+    color: white; 
+    background: #8d550c; 
+    border-color: black; 
+}
+
+
+
+article {
+    height: fit-content;
+    max-width: 1080px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-rows: auto auto auto; 
+    gap: 24px;
+}
+
+
+.intro-content {
+    display: grid;
+
+    grid-template-columns: 1fr 400px; 
+    gap: 32px;
+    align-items: start;
+    margin-bottom: 8px; 
+}
+
+
+h1 {
+    font-size: 28px;
+    font-weight: 400;
+    color: #8d5b1a; 
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin: 10px 0 20px 0;
+}
+
+
+.limited-highlight {
+    color: #cc0000; 
+}
+
+p {
+    font-size: 24px;
+    max-width: 60ch;
+    font-weight: 400;
+    line-height: 1.4;
+    margin-top: 0;
+}
+
+
+article img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+
+table {
+    width: 100%;
+    max-width: 1080px;
+    border-collapse: collapse;
+    border: 3px solid black;
+    box-shadow: 3px 3px 0 0 black;
+}
+
+
+th {
+    background: #8d5b1a; 
+    color: white;
+    font-size: 24px;
+    padding: 12px;
+    text-align: left; 
+    border-bottom: 3px solid black;
+    border-right: 3px solid black;
+}
+
+th:last-child {
+    border-right: none;
+}
+
+
+td {
+    background: #feda70; 
+    padding: 12px;
+    font-size: 20px;
+    color: #333;
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+}
+
+tr td:last-child {
+    border-right: none;
+}
+
+tr:first-child td {
+    border-top: none; 
+}
+
+tr:last-child td {
+    border-bottom: 3px solid black;
+}
+
+
+.order-button {
+    background: #8d5b1a;
+    color: white;
+    font-size: 24px;
+    padding: 15px 30px;
+    border-radius: 12px;
+    border: 3px solid black;
+    cursor: pointer;
+    display: block; 
+    width: 100%;
+    box-sizing: border-box; 
+    font-weight: bold;
+    box-shadow: 3px 3px 0 0 black; 
+    text-transform: uppercase;
+    margin-top: 8px; 
+    margin-bottom: 32px; 
+    text-align: center;
+}
+
+footer {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 10px;
+    }
+
+    nav button {
+        flex: 1;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .text-content h1 {
+        font-size: 22px;
+    }
+
+    .text-content h2 {
+        font-size: 18px;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        padding: 10px;
+    }
+
+    td {
+        border: none;
+        padding: 6px 0;
+    }
+
+    .order-button {
+        font-size: 16px;
+    }
+}
